@@ -997,6 +997,7 @@ void character::career_analysis()
     {
         if (education > 120)
             career_result = "You made significant contributions to science.";
+        // 1000th lineeeeYAYAYYAAAAAAAAAAAAYYAYAYAYAYAYAAAAAAAAAAAAHIHIHHIHHIHHIIHI
         else
             career_result = "You worked in research but gained limited recognition.";
     }
